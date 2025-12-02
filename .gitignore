@@ -1,0 +1,59 @@
+# Compiled Object Files
+*.o
+*.obj
+*.elf
+
+# Compiled Executables
+sr
+router/sr
+*.out
+*.exe
+
+# Dependency Files
+*.d
+.*.d
+
+# Build Artifacts
+*.a
+*.lib
+*.so
+*.dylib
+
+# Debug Files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Log Files
+*.log
+*.pcap
+
+# Backup Files
+*~
+*.bak
+*.orig
+README_old.md
+
+# Test Output
+*.out
+nohup.out
